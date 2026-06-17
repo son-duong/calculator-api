@@ -16,5 +16,10 @@ namespace Calulator.Services
 
             return a / b;
         }
+
+        public double ProcessCalculator(double num1, double num2,Func<double, double, double> op)
+        {
+            return op(num1, num2);
+        }
     }
 }

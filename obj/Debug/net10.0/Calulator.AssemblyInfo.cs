@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Calulator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1eea2c001b7f23ad83e7e64f4f9835dbc5592380")]
 [assembly: System.Reflection.AssemblyProductAttribute("Calulator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Calulator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

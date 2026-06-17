@@ -31,3 +31,4 @@ C:\Users\sarty.duong\Calulator\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerU
 C:\Users\sarty.duong\Calulator\obj\Debug\net10.0\Calulator.csproj.AssemblyReference.cache
 C:\Users\sarty.duong\Calulator\obj\Debug\net10.0\Calulator.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\sarty.duong\Calulator\obj\Debug\net10.0\Calulator.csproj.Up2Date
+C:\Users\sarty.duong\Calulator\obj\Debug\net10.0\Calulator.sourcelink.json
