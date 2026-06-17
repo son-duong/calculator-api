@@ -1,0 +1,15 @@
+# Build result
+bin/
+obj/
+
+# Rider / VS Code / Visual Studio
+.vs/
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+
+# Logs
+*.log
